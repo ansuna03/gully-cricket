@@ -1,0 +1,19 @@
+{
+  "name": "gully-cricket",
+  "slug": "gully-cricket",
+  "extra": {
+    "eas": {
+      "projectId": "e4dfcf3e-3140-4ccc-8d82-05222956b581"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.gullycricket.byjakochiworld.com"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e4dfcf3e-3140-4ccc-8d82-05222956b581"
+      }
+    }
+  }
+}
